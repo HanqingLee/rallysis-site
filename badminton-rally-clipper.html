@@ -131,6 +131,40 @@
     th { color: var(--muted); font-weight: 600; }
     ul { padding-left: 1.2em; margin: 8px 0 0; }
     li { margin: 0.45em 0; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    @media (max-width: 780px) {
+      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .gallery-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px;
+      background: #fafcf9;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid #dfe8e2;
+      display: block;
+    }
+    .gallery-item strong {
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+    .gallery-item span {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
     footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
     footer a { color: var(--green); }
   </style>
@@ -171,6 +205,33 @@
       <source src="https://rallysis.asia/media/Rallysis_V2_Horizontal_EN_16x9.mp4" type="video/mp4">
       <source src="https://github.com/HanqingLee/rallysis-site/releases/download/v1.1.0/Rallysis_V2_Horizontal_EN_16x9.mp4" type="video/mp4">
     </video>
+  </div>
+
+  <div class="card" id="heatmap-gallery">
+      <h2>v1.1 Real In-App Heatmap Gallery (On-Device iPhone Captures) <span class="pill">Click to Zoom</span></h2>
+      <p>Genuine unretouched captures from Rallysis v1.1.0 on iPhone — showing singles 9-zone heatmaps, doubles A/B positioning layers, court gap insights, and 0.1s clip-to-review integration.</p>
+    <div class="gallery-grid">
+        <a class="gallery-item" href="media/v110-singles-heatmap.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-singles-heatmap.jpg" alt="Rallysis v1.1 Singles 9-Zone Heatmap" loading="lazy">
+          <strong>1. Singles 9-Zone Heatmap</strong>
+          <span>Court coverage across 9 zones, center recovery distance, and movement density.</span>
+        </a>
+        <a class="gallery-item" href="media/v110-doubles-heatmap.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-doubles-heatmap.jpg" alt="Rallysis v1.1 Doubles A/B Positioning Heatmap" loading="lazy">
+          <strong>2. Doubles A/B Heatmap</strong>
+          <span>Dual-color player trails, partner spacing metrics, and live A/B filters.</span>
+        </a>
+        <a class="gallery-item" href="media/v110-tactical-insights.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-tactical-insights.jpg" alt="Rallysis v1.1 Formation and 3x3 Court Gap Matrix" loading="lazy">
+          <strong>3. Formation &amp; Court Gaps</strong>
+          <span>Front-back vs. side-by-side share, rotation count, and 3×3 open-zone matrix.</span>
+        </a>
+        <a class="gallery-item" href="media/v110-studio-review.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-studio-review.jpg" alt="Rallysis v1.1 0.1s Studio Trim and Review Link" loading="lazy">
+          <strong>4. 0.1s Studio + Review</strong>
+          <span>Trim rallies with 0.1s precision, merge favorites, and launch post-match heatmaps.</span>
+        </a>
+    </div>
   </div>
 
   <div class="card">

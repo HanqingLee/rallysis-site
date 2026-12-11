@@ -314,6 +314,40 @@
       font-size: 0.94rem;
       color: var(--muted);
     }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    @media (max-width: 780px) {
+      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .gallery-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px;
+      background: #fafcf9;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid #dfe8e2;
+      display: block;
+    }
+    .gallery-item strong {
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+    .gallery-item span {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
     footer {
       margin-top: 52px;
       padding-top: 20px;
@@ -392,6 +426,33 @@
         <li><strong>后台切出断点续算</strong>：长录像分析过程中切出 App 可自动暂停并在回来后继续，长局处理更稳。</li>
         <li><strong>更流畅的记录管理与隐私默认项</strong>：删除记录与原始视频已移至后台线程消除卡顿；检测算法改进反馈默认关闭并同步更新隐私声明。</li>
       </ul>
+    </div>
+
+    <div class="card" id="heatmap-gallery">
+      <h2>v1.1 实机热图画廊（iPhone 本地离线真实界面） <span class="pill">点击查看大图</span></h2>
+      <p>以下均为 Rallysis v1.1.0（iPhone 端）真实截屏，展示赛后单打九宫格热图、双打 A/B 站位热图、场区空当分析与 0.1 秒剪辑复盘联动。</p>
+      <div class="gallery-grid">
+        <a class="gallery-item" href="media/v110-singles-heatmap.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-singles-heatmap.jpg" alt="Rallysis v1.1 单打九宫格与移动热图" loading="lazy">
+          <strong>1. 单打九宫格与移动热图</strong>
+          <span>统计 9 大场区覆盖率、中心回位距离与落脚热点分布。</span>
+        </a>
+        <a class="gallery-item" href="media/v110-doubles-heatmap.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-doubles-heatmap.jpg" alt="Rallysis v1.1 双打 A/B 站位热图" loading="lazy">
+          <strong>2. 双打 A/B 站位热图</strong>
+          <span>双人分色叠加显示活动范围与队友间距，支持单人视角切换。</span>
+        </a>
+        <a class="gallery-item" href="media/v110-tactical-insights.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-tactical-insights.jpg" alt="Rallysis v1.1 站位队形与场区空当矩阵" loading="lazy">
+          <strong>3. 站位队形与场区空当</strong>
+          <span>自动量化前后/并排/斜线站位占比、轮转次数与 3×3 空当率。</span>
+        </a>
+        <a class="gallery-item" href="media/v110-studio-review.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-studio-review.jpg" alt="Rallysis v1.1 单页 0.1 秒剪辑与复盘联动" loading="lazy">
+          <strong>4. 0.1 秒剪辑 + 复盘联动</strong>
+          <span>同页微调回合边界、跨场收藏导出，并一键生成赛后热图复盘。</span>
+        </a>
+      </div>
     </div>
 
     <div class="card">
@@ -494,6 +555,33 @@
         <li><strong>Background pause &amp; resume</strong>: safely switch apps during long match analysis and pick up right where you left off.</li>
         <li><strong>Smoother deletion &amp; privacy-first defaults</strong>: off-main-thread record deletion, playback offset &amp; trim-bar fixes, and optional detection feedback turned off by default.</li>
       </ul>
+    </div>
+
+    <div class="card" id="heatmap-gallery-en">
+      <h2>v1.1 Real In-App Heatmap Gallery (On-Device iPhone Captures) <span class="pill">Click to Zoom</span></h2>
+      <p>Genuine unretouched captures from Rallysis v1.1.0 on iPhone — showing singles 9-zone heatmaps, doubles A/B positioning layers, court gap insights, and 0.1s clip-to-review integration.</p>
+      <div class="gallery-grid">
+        <a class="gallery-item" href="media/v110-singles-heatmap.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-singles-heatmap.jpg" alt="Rallysis v1.1 Singles 9-Zone Heatmap" loading="lazy">
+          <strong>1. Singles 9-Zone Heatmap</strong>
+          <span>Court coverage across 9 zones, center recovery distance, and movement density.</span>
+        </a>
+        <a class="gallery-item" href="media/v110-doubles-heatmap.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-doubles-heatmap.jpg" alt="Rallysis v1.1 Doubles A/B Positioning Heatmap" loading="lazy">
+          <strong>2. Doubles A/B Heatmap</strong>
+          <span>Dual-color player trails, partner spacing metrics, and live A/B filters.</span>
+        </a>
+        <a class="gallery-item" href="media/v110-tactical-insights.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-tactical-insights.jpg" alt="Rallysis v1.1 Formation and 3x3 Court Gap Matrix" loading="lazy">
+          <strong>3. Formation &amp; Court Gaps</strong>
+          <span>Front-back vs. side-by-side share, rotation count, and 3×3 open-zone matrix.</span>
+        </a>
+        <a class="gallery-item" href="media/v110-studio-review.jpg" target="_blank" rel="noopener">
+          <img src="media/v110-studio-review.jpg" alt="Rallysis v1.1 0.1s Studio Trim and Review Link" loading="lazy">
+          <strong>4. 0.1s Studio + Review</strong>
+          <span>Trim rallies with 0.1s precision, merge favorites, and launch post-match heatmaps.</span>
+        </a>
+      </div>
     </div>
 
     <div class="card">

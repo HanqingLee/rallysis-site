@@ -62,6 +62,40 @@
     a { color: var(--green); }
     .cta-btn { display: inline-flex; align-items: center; background: var(--green); color: #fff !important; text-decoration: none; font-weight: 600; padding: 11px 18px; border-radius: 12px; }
     .cta-btn:hover { background: var(--green-dark); }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    @media (max-width: 780px) {
+      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .gallery-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px;
+      background: #fafcf9;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid #dfe8e2;
+      display: block;
+    }
+    .gallery-item strong {
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+    .gallery-item span {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
     footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
   </style>
 </head>
@@ -131,6 +165,33 @@
     </div>
   </div>
 
+  <div class="card" id="heatmap-gallery">
+    <h2>v1.1 Real In-App Heatmap Screenshots (4× High-Res JPG)</h2>
+    <p>Unretouched iPhone screenshots from Rallysis v1.1.0 ready for articles, reviews, and club newsletters (click any image for full resolution).</p>
+    <div class="gallery-grid">
+      <a class="gallery-item" href="media/v110-singles-heatmap.jpg" target="_blank" rel="noopener">
+        <img src="media/v110-singles-heatmap.jpg" alt="Singles 9-Zone Heatmap" loading="lazy">
+        <strong>Singles 9-Zone Heatmap</strong>
+        <span>Coverage grid + movement density</span>
+      </a>
+      <a class="gallery-item" href="media/v110-doubles-heatmap.jpg" target="_blank" rel="noopener">
+        <img src="media/v110-doubles-heatmap.jpg" alt="Doubles A/B Heatmap" loading="lazy">
+        <strong>Doubles A/B Heatmap</strong>
+        <span>Dual-player positioning &amp; spacing</span>
+      </a>
+      <a class="gallery-item" href="media/v110-tactical-insights.jpg" target="_blank" rel="noopener">
+        <img src="media/v110-tactical-insights.jpg" alt="Doubles Formation & Court Gaps" loading="lazy">
+        <strong>Formation &amp; Court Gaps</strong>
+        <span>3×3 open-zone matrix &amp; rotations</span>
+      </a>
+      <a class="gallery-item" href="media/v110-studio-review.jpg" target="_blank" rel="noopener">
+        <img src="media/v110-studio-review.jpg" alt="0.1s Studio & Review Link" loading="lazy">
+        <strong>0.1s Studio + Review</strong>
+        <span>Dual-handle trim &amp; heatmap entry</span>
+      </a>
+    </div>
+  </div>
+
   <div class="card">
     <h2>Downloadable Promo Assets (Direct CDN Links)</h2>
     <table>
@@ -143,6 +204,7 @@
         <tr><td><code>Rallysis_V1_Vertical_EN_9x16.mp4</code></td><td>1080×1920 · 32s · 12.8 MB</td><td>IG Reels, TikTok, YouTube Shorts (EN)</td><td><a href="https://github.com/HanqingLee/rallysis-site/releases/download/v1.1.0/Rallysis_V1_Vertical_EN_9x16.mp4">MP4</a></td></tr>
         <tr><td><code>Rallysis_V1_Vertical_ZH_9x16.mp4</code></td><td>1080×1920 · 32s · 12.9 MB</td><td>小红书、抖音、视频号竖屏 (ZH)</td><td><a href="https://github.com/HanqingLee/rallysis-site/releases/download/v1.1.0/Rallysis_V1_Vertical_ZH_9x16.mp4">MP4</a></td></tr>
         <tr><td>5× Platform Covers (<code>3:4</code>, <code>9:16</code>, <code>16:9</code>)</td><td>RGB JPG · 167–224 KB</td><td>Video Thumbnails &amp; Social Cards</td><td><a href="https://github.com/HanqingLee/rallysis-site/releases/tag/v1.1.0">All Covers</a></td></tr>
+        <tr><td><code>v110-singles-heatmap.jpg</code> (plus 3× v1.1 gallery JPGs)</td><td>660×1434 · High-Res JPG</td><td>v1.1 Post-Match Heatmap Articles &amp; Reviews</td><td><a href="media/v110-singles-heatmap.jpg">Singles</a> · <a href="media/v110-doubles-heatmap.jpg">Doubles</a> · <a href="media/v110-tactical-insights.jpg">Gaps</a> · <a href="media/v110-studio-review.jpg">Studio</a></td></tr>
         <tr><td><code>app-icon.png</code> &amp; <code>og-cover.jpg</code></td><td>PNG / 1200×630 JPG</td><td>App Icon &amp; Article Header</td><td><a href="app-icon.png">Icon</a> · <a href="og-cover.jpg">OG Cover</a></td></tr>
       </tbody>
     </table>
