@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-itunes-app" content="app-id=6827561191">
   <link rel="canonical" href="https://rallysis.asia/">
-  <title>羽律 Rallysis — 羽毛球整场录像自动分回合剪辑 (iPhone)</title>
-  <meta name="description" content="录完整场羽毛球录像或导入相册长视频，在 iPhone 本地离线自动分出每一个回合，支持 0.1 秒双把手微调与合并发群。核心剪辑与 720p 导出免费可用，去水印与 1080p/原画质可选一次性买断，不做订阅。">
+  <title>羽律 Rallysis v1.1.0 — 羽毛球整场录像自动分回合剪辑与赛后热图复盘 (iPhone)</title>
+  <meta name="description" content="Rallysis v1.1.0 现已上线：iPhone 本地离线自动分出羽毛球回合，新增自动球场标定、单打九宫格与双打站位热图、多场次自动拆分及后台断点续算。核心与 720p 导出不限时长免费，¥18/$2.99 可选一次性买断，无订阅。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="羽律 Rallysis — Badminton Rally Cut (iPhone)">
-  <meta property="og:description" content="Turn full badminton match recordings into ready-to-share rally clips offline on iPhone. Free core workflow, one-time early-bird lifetime unlock, zero subscriptions.">
+  <meta property="og:title" content="羽律 Rallysis v1.1.0 — Badminton Rally Cut &amp; Post-Match Review (iPhone)">
+  <meta property="og:description" content="Turn full badminton match recordings into ready-to-share rally clips plus on-device court calibration, singles 9-zone &amp; doubles heatmaps on iPhone. Free core workflow, no subscriptions.">
   <meta property="og:url" content="https://rallysis.asia/">
   <meta property="og:image" content="https://rallysis.asia/og-cover.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Rallysis — Badminton Rally Cut (iPhone)">
-  <meta name="twitter:description" content="Split full badminton match videos into rallies offline on iPhone. No cloud upload, no subscription.">
+  <meta name="twitter:title" content="Rallysis v1.1.0 — Badminton Rally Cut &amp; Heatmaps (iPhone)">
+  <meta name="twitter:description" content="Split full badminton match videos into rallies &amp; view on-device post-match heatmaps offline on iPhone. No cloud upload, no subscription.">
   <meta name="twitter:image" content="https://rallysis.asia/og-cover.jpg">
   <script type="application/ld+json">
   {
@@ -26,14 +26,14 @@
     "alternateName": "羽律 - 羽毛球回合剪辑",
     "operatingSystem": "iOS",
     "applicationCategory": "SportsApplication",
-    "softwareVersion": "1.0.1",
+    "softwareVersion": "1.1.0",
     "url": "https://rallysis.asia/",
     "downloadUrl": "https://apps.apple.com/app/id6827561191",
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Free core rally detection & 720p export; optional early-bird Lifetime Unlock IAP ($2.99 / ¥18) removes watermark and unlocks 1080p/source export."
+      "description": "Free core rally detection & 720p export (unlimited video length); optional one-time Lifetime Unlock IAP ($2.99 / ¥18) removes watermark and unlocks 1080p/source export."
     }
   }
   </script>
@@ -210,6 +210,23 @@
       margin: 18px 0;
       background: var(--card);
     }
+    .video-card video {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      aspect-ratio: 16 / 9;
+      background: #0d1511;
+      display: block;
+    }
+    .video-caption {
+      margin: 10px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .video-caption a { color: var(--green); }
+    @media (prefers-color-scheme: dark) {
+      .video-caption a { color: var(--lime); }
+    }
     .step-card {
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -326,27 +343,35 @@
   <!-- ==================== CHINESE ==================== -->
   <section data-lang="zh">
     <div class="badge-row">
-      <span class="pill">仅限 iPhone · 现网 v1.0.1</span>
+      <span class="pill">仅限 iPhone · v1.1.0 已上线</span>
       <span class="pill">全本地离线 · 无需登录</span>
       <span class="pill">不做订阅 · 一次性解锁</span>
     </div>
     <h2 class="hero-title">50 分钟球局录像，自动拆出每一个回合</h2>
     <p class="lead">
-      拍完整场双打或单打，不再自己一分钟一分钟拖时间轴找发球点。导入长视频或边录边看，羽律在 iPhone 本地自动识别回合区间，单页完成 0.1 秒双把手微调与多拍合并发群。
+      拍完整场双打或单打，不再自己一分钟一分钟拖时间轴找发球点。导入长视频或边录边看，羽律在 iPhone 本地自动识别回合区间，单页完成 0.1 秒双把手微调、多拍合并发群与赛后站位热图复盘。
     </p>
     <div class="cta-box">
-      <!-- 上线链接：已使用现网直达地址；若从 ASC App 分析 -> 营销活动拿到 Provider Token (pt=)，可升级为 ?pt=<pt>&ct=website&mt=8 -->
       <a class="cta-btn" href="https://apps.apple.com/app/id6827561191" target="_blank" rel="noopener">
         前往 App Store 免费下载 (iPhone)
       </a>
-      <span class="cta-note">基础识别与 720p 导出免费可用 · 去水印及原画质早鸟买断 ¥18</span>
+      <span class="cta-note">基础识别与 720p 导出不限时长免费 · 去水印及原画质买断 ¥18</span>
+    </div>
+
+    <div class="card video-card">
+      <h2>30 秒看懂实机效果（真机画面 + 球局原声）</h2>
+      <video controls playsinline preload="none" poster="media/cover_V2_horizontal_zh_16x9.jpg">
+        <source src="https://rallysis.asia/media/Rallysis_V2_Horizontal_ZH_16x9.mp4" type="video/mp4">
+        <source src="https://github.com/HanqingLee/rallysis-site/releases/download/v1.1.0/Rallysis_V2_Horizontal_ZH_16x9.mp4" type="video/mp4">
+      </video>
+      <p class="video-caption">100% iPhone 本地离线处理，支持单条直出与多回合合并导出。更多竖屏/横屏宣传片与封面图见 <a href="press.html">媒体与博主素材包</a>。</p>
     </div>
 
     <div class="grid-3">
       <div class="step-card">
         <div class="step-num">1</div>
         <h3>录完整场或导入原片</h3>
-        <p>支持架好手机直接录制（边录边分析）或从相册导入 50–70 分钟长视频，显示进度与预计剩余时间。</p>
+        <p>支持架好手机直接录制（边录边分析）或从相册导入 50–70 分钟长视频，支持后台切出暂停与断点续算。</p>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
@@ -355,9 +380,18 @@
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
-        <h3>收藏多拍，一键合并发群</h3>
-        <p>跨场次星标收藏精彩回合，单条直出或合并为一条精彩片段发给搭档、球友群和朋友圈。</p>
+        <h3>收藏合并发群 + 赛后热图</h3>
+        <p>跨场次星标收藏精彩回合一键发群，并支持自动球场标定、单打九宫格与双打站位热图复盘。</p>
       </div>
+    </div>
+
+    <div class="card">
+      <h2>v1.1.0 现已上线：端侧赛后复盘与性能升级 <span class="pill">App Store 已更新</span></h2>
+      <ul>
+        <li><strong>赛后复盘工作流</strong>：支持自动球场标定与出画微调、单打九宫格与双打站位热图、多场次自动拆分与对比。</li>
+        <li><strong>后台切出断点续算</strong>：长录像分析过程中切出 App 可自动暂停并在回来后继续，长局处理更稳。</li>
+        <li><strong>更流畅的记录管理与隐私默认项</strong>：删除记录与原始视频已移至后台线程消除卡顿；检测算法改进反馈默认关闭并同步更新隐私声明。</li>
+      </ul>
     </div>
 
     <div class="card">
@@ -374,13 +408,13 @@
           </ul>
         </div>
         <div class="price-card featured">
-          <strong>一次性永久解锁 <span class="pill">1.0.x 早鸟价</span></strong>
+          <strong>一次性永久解锁 <span class="pill">早鸟价维持中</span></strong>
           <div class="price-tag">¥18 买断</div>
           <ul>
             <li>导出移除右下角水印</li>
             <li>解锁 1080p 与原画质无损导出</li>
-            <li>一次付费永久有效，后续基础迭代不额外收月费</li>
-            <li>说明：1.1 赛后复盘能力正式上线前维持当前早鸟价</li>
+            <li>一次付费永久有效，后续迭代不额外收月费</li>
+            <li>无订阅套路，v1.1.0 上线继续维持当前 ¥18 买断价</li>
           </ul>
         </div>
       </div>
@@ -392,18 +426,10 @@
     </div>
 
     <div class="card">
-      <h2>1.1 版本路线图 <span class="pill">内测中 · 即将推出</span></h2>
-      <ul>
-        <li><strong>端侧赛后复盘（即将推出）</strong>：单打九宫格覆盖分析、双打站位热图、场次自动分段与统计。</li>
-        <li><strong>机身与体验优化（即将推出）</strong>：后台切换断点续算与更多机位适配持续打磨中。</li>
-      </ul>
-    </div>
-
-    <div class="card">
       <h2>常见问题（FAQ）</h2>
       <details>
         <summary>1. 为什么导入长视频后占用了手机空间？怎么清理？</summary>
-        <p>为了保证反复打开剪辑流畅且不依赖云端，导入或录制的视频会暂存一份副本到 App 私有存储中。导出分享后，可在 App 内进入「我的 → 设置 → 清空全部记录」释放空间，不会删除系统相册里的原始录像。</p>
+        <p>为了保证反复打开剪辑流畅且不依赖云端，导入或录制的视频会暂存一份副本到 App 私有存储中。导出分享后，可在 App 内进入「我的 → 设置 → 清空全部记录」释放空间（v1.1.0 已优化删除流畅度），不会删除系统相册里的原始录像。</p>
       </details>
       <details>
         <summary>2. 免费版导出角标里的日期、地点和天气是哪里来的？</summary>
@@ -419,27 +445,35 @@
   <!-- ==================== ENGLISH ==================== -->
   <section data-lang="en">
     <div class="badge-row">
-      <span class="pill">iPhone Only · v1.0.1 Live</span>
+      <span class="pill">iPhone Only · v1.1.0 Live</span>
       <span class="pill">Fully Offline · No Account</span>
       <span class="pill">No Subscriptions · One-Time Unlock</span>
     </div>
     <h2 class="hero-title">Turn a 50-minute badminton match into ready-to-share rally clips</h2>
     <p class="lead">
-      Stop scrubbing through an hour of dead time between points. Record live on court or import a full match recording — Rallysis detects each rally offline on your iPhone, lets you fine-tune boundaries down to 0.1s, and merges favorites for your club chat.
+      Stop scrubbing through an hour of dead time between points. Record live on court or import a full match recording — Rallysis detects each rally offline on your iPhone, lets you trim boundaries down to 0.1s, merge highlights for your club chat, and review singles/doubles heatmaps.
     </p>
     <div class="cta-box">
-      <!-- Live link without placeholder; upgrade to ?pt=<pt>&ct=website&mt=8 once Provider Token is fetched from ASC Analytics -->
       <a class="cta-btn" href="https://apps.apple.com/app/id6827561191" target="_blank" rel="noopener">
         Download on the App Store (iPhone)
       </a>
-      <span class="cta-note">Free core workflow &amp; 720p export · Early-bird Lifetime Unlock $2.99</span>
+      <span class="cta-note">Unlimited 720p export free · One-time Lifetime Unlock $2.99</span>
+    </div>
+
+    <div class="card video-card">
+      <h2>Watch the 30-second Demo (Real Match Output + On-Device Workflow)</h2>
+      <video controls playsinline preload="none" poster="media/cover_V2_horizontal_en_16x9.jpg">
+        <source src="https://rallysis.asia/media/Rallysis_V2_Horizontal_EN_16x9.mp4" type="video/mp4">
+        <source src="https://github.com/HanqingLee/rallysis-site/releases/download/v1.1.0/Rallysis_V2_Horizontal_EN_16x9.mp4" type="video/mp4">
+      </video>
+      <p class="video-caption">100% offline processing on iPhone. Vertical 9:16 cuts, 16:9 demos, and high-res covers are available in our <a href="press.html">Press &amp; Creator Media Kit</a>.</p>
     </div>
 
     <div class="grid-3">
       <div class="step-card">
         <div class="step-num">1</div>
         <h3>Record or import full match</h3>
-        <p>Capture live on court or import 50–70 minute recordings from Photos, with real-time progress and time remaining.</p>
+        <p>Capture live on court or import 50–70 minute recordings from Photos, with background pause &amp; resume for long analyses.</p>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
@@ -448,9 +482,18 @@
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
-        <h3>Favorite &amp; merge for group chat</h3>
-        <p>Star rallies across matches and export them individually or merged into one highlight clip for WhatsApp, LINE, or WeChat.</p>
+        <h3>Merge clips + heatmaps</h3>
+        <p>Star favorites across matches for group chat, and explore v1.1.0 auto court calibration, 9-zone coverage &amp; doubles heatmaps.</p>
       </div>
+    </div>
+
+    <div class="card">
+      <h2>New in v1.1.0 (Live Now): Post-Match Review &amp; Reliability <span class="pill">Available on App Store</span></h2>
+      <ul>
+        <li><strong>On-device post-match review</strong>: automatic court calibration with fine-tuning, singles 9-zone &amp; doubles court heatmaps, and multi-match session splitting.</li>
+        <li><strong>Background pause &amp; resume</strong>: safely switch apps during long match analysis and pick up right where you left off.</li>
+        <li><strong>Smoother deletion &amp; privacy-first defaults</strong>: off-main-thread record deletion, playback offset &amp; trim-bar fixes, and optional detection feedback turned off by default.</li>
+      </ul>
     </div>
 
     <div class="card">
@@ -467,13 +510,13 @@
           </ul>
         </div>
         <div class="price-card featured">
-          <strong>Lifetime Unlock <span class="pill">v1.0.x Early-Bird</span></strong>
+          <strong>Lifetime Unlock <span class="pill">Early-Bird Active</span></strong>
           <div class="price-tag">$2.99 once</div>
           <ul>
             <li>Remove export watermark</li>
             <li>Unlock 1080p &amp; source-quality export</li>
             <li>Pay once, keep it — no monthly or annual subscription fatigue</li>
-            <li>Early-bird price applies prior to v1.1 post-match review launch</li>
+            <li>Early-bird one-time price remains active for v1.1.0 launch</li>
           </ul>
         </div>
       </div>
@@ -481,15 +524,7 @@
 
     <div class="notice">
       <strong>Setup Tips &amp; Honest Limits:</strong>
-      Runs on a single iPhone (no Apple Watch needed). Landscape framing with the full court visible from a fixed ~2m tripod behind the baseline gives the most reliable results. Handheld shake, strong backlight, or extreme side angles can shift split points — dual handles let you correct boundaries manually in seconds.
-    </div>
-
-    <div class="card">
-      <h2>v1.1 Roadmap <span class="pill">In Beta · Coming Soon</span></h2>
-      <ul>
-        <li><strong>On-device post-match review (coming soon in v1.1)</strong>: singles 9-zone coverage, doubles positioning heatmaps, and session management.</li>
-        <li><strong>Reliability &amp; angle improvements (coming soon in v1.1)</strong>: checkpoint resume when switching apps and wider court-angle support.</li>
-      </ul>
+      Runs on a single iPhone (no Apple Watch needed). Landscape framing with the full court visible from a fixed ~2m tripod behind the baseline gives the most reliable rally splits and court calibration. Handheld shake, strong backlight, or extreme side angles can shift split points — dual handles let you correct boundaries manually in seconds.
     </div>
 
     <div class="card">
@@ -512,6 +547,7 @@
   <footer>
     <a href="guide.html">机位与剪辑指南 / Filming Guide</a> ·
     <a href="badminton-rally-clipper.html">Auto Rally Clipper (EN)</a> ·
+    <a href="press.html">媒体与博主素材包 / Press &amp; Media Kit</a> ·
     <a href="support.html">Support / 支持</a> ·
     <a href="privacy.html">Privacy Policy / 隐私政策</a> ·
     <a href="https://github.com/HanqingLee/rallysis-site/issues" target="_blank" rel="noopener">Feedback / 问题反馈</a><br>

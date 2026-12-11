@@ -6,10 +6,10 @@
   <meta name="apple-itunes-app" content="app-id=6827561191">
   <link rel="canonical" href="https://rallysis.asia/guide.html">
   <title>羽毛球拍球机位与自动分回合剪辑指南 | Badminton Court Filming Guide — Rallysis</title>
-  <meta name="description" content="用 iPhone 拍羽毛球双打/单打录像怎么摆三脚架？三步机位设置清单、避免微信压缩导出、以及如何在本地自动切出每一个回合。">
+  <meta name="description" content="用 iPhone 拍羽毛球双打/单打录像怎么摆三脚架？三步机位设置清单、避免微信压缩导出、以及如何在本地自动切出每个回合与生成 v1.1.0 站位热图。">
   <meta property="og:type" content="article">
   <meta property="og:title" content="羽毛球拍球机位与自动分回合剪辑指南 — 羽律 Rallysis">
-  <meta property="og:description" content="底线 2 米三脚架怎么摆、如何锁曝光防频闪、以及 50 分钟原片如何在 iPhone 本地自动分出每个回合。">
+  <meta property="og:description" content="底线 2 米三脚架怎么摆、如何锁曝光防频闪、以及 50 分钟原片如何在 iPhone 本地自动分出每个回合与赛后站位热图。">
   <meta property="og:url" content="https://rallysis.asia/guide.html">
   <meta property="og:image" content="https://rallysis.asia/og-cover.jpg">
   <meta property="og:image:width" content="1200">
@@ -21,11 +21,11 @@
     "@context": "https://schema.org",
     "@type": "HowTo",
     "name": "How to Film a Badminton Match on iPhone and Auto-Split Rallies",
-    "description": "Court tripod placement, iPhone camera settings, and offline rally splitting workflow using Rallysis.",
+    "description": "Court tripod placement, iPhone camera settings, and offline rally splitting + v1.1.0 heatmap workflow using Rallysis.",
     "step": [
       {"@type": "HowToStep", "name": "Place fixed tripod behind the baseline", "text": "Set a tripod ~2m behind the baseline at roughly 1.8–2.2m height so all four corners of the court stay in frame."},
       {"@type": "HowToStep", "name": "Lock landscape 1x lens and exposure", "text": "Use 1x wide lens (not ultra-wide distortion unless space is tight), horizontal orientation, and lock AE/AF on the court."},
-      {"@type": "HowToStep", "name": "Split rallies offline in Rallysis", "text": "Import the full match recording into Rallysis on iPhone, review automatically detected rallies, adjust any boundary to 0.1s, and export merged highlights."}
+      {"@type": "HowToStep", "name": "Split rallies and review heatmaps offline in Rallysis", "text": "Import the full match recording into Rallysis on iPhone, review automatically detected rallies, adjust any boundary to 0.1s, inspect v1.1.0 singles 9-zone or doubles court heatmaps, and export merged highlights."}
     ]
   }
   </script>
@@ -91,6 +91,7 @@
       <nav class="nav-links">
         <a href="index.html">首页 Home</a>
         <a href="badminton-rally-clipper.html">EN Overview</a>
+        <a href="press.html">Press Kit</a>
       </nav>
       <div class="lang-switch">
         <button id="btn-zh" class="active" type="button" onclick="setLang('zh')">中文</button>
@@ -101,12 +102,12 @@
 
   <section data-lang="zh">
     <h1>羽毛球拍球机位与自动分回合剪辑指南</h1>
-    <p class="lead">想让整场 50–70 分钟球局录像在 iPhone 本地准确自动拆出每个回合，机位摆放比手机型号更关键。下面这套实操清单可直接复用在每周约球里。</p>
+    <p class="lead">想让整场 50–70 分钟球局录像在 iPhone 本地准确自动拆出每个回合并生成 v1.1.0 站位热图，机位摆放比手机型号更关键。下面这套实操清单可直接复用在每周约球里。</p>
 
     <div class="card">
       <h2>1. 最稳机位摆法（底线后方固定三脚架）</h2>
       <ul>
-        <li><strong>位置与高度</strong>：摆在底线正后方约 1.5–2.5 米处，三脚架升到约 1.8–2.2 米高，能同时看到网带、四个边线角和对方半场落点。</li>
+        <li><strong>位置与高度</strong>：摆在底线正后方约 1.5–2.5 米处，三脚架升到约 1.8–2.2 米高，能同时看到网带、四个边线角和对方半场落点（也是 v1.1.0 自动球场标定、单打九宫格与双打站位热图最准的视角）。</li>
         <li><strong>横屏 1x 焦段</strong>：优先用 iPhone 1x 主摄横屏拍摄（1080p 30fps 或 60fps 即可，既省空间又足够清晰）。只有球场后方空间极窄时才退到 0.5x。</li>
         <li><strong>锁焦防闪烁</strong>：打开相机后长按屏幕球网中央锁定 AE/AF，避免球员进出画面时亮度反复跳变。</li>
       </ul>
@@ -122,10 +123,10 @@
     </div>
 
     <div class="card">
-      <h2>3. 拍完进「羽律 Rallysis」一键出片与发群技巧</h2>
+      <h2>3. 拍完进「羽律 Rallysis v1.1.0」一键出片与赛后复盘</h2>
       <ul>
-        <li>在 iPhone 上导入整场原片或直接用 App 现场录制，本地离线自动标出每个回合起止点。</li>
-        <li>遇到极短发球失误或某拍多拍起止想微调，用单页双把手按 0.1 秒精度拖动或手动拆分。</li>
+        <li>在 iPhone 上导入整场原片或直接用 App 现场录制，本地离线自动标出每个回合起止点（长录像分析支持切出后台暂停与断点续算）。</li>
+        <li>遇到极短发球失误或某拍多拍起止想微调，用单页双把手按 0.1 秒精度拖动或手动拆分；进入赛后复盘即可查看自动球场标定、单打九宫格与双打热图。</li>
         <li><strong>微信发群防糊技巧</strong>：合并导出后直接用「发送视频」可能被轻微压缩；发高清长片段或跨设备传给搭档时，建议走微信「发送文件」、AirDrop 或 iCloud Drive。</li>
       </ul>
     </div>
@@ -135,12 +136,12 @@
 
   <section data-lang="en">
     <h1>Badminton Court Tripod &amp; Auto-Rally Clipping Guide</h1>
-    <p class="lead">Getting clean, accurate rally splits from a 60-minute club match depends mostly on tripod placement. Use this quick court setup before your next session.</p>
+    <p class="lead">Getting clean, accurate rally splits and v1.1.0 court heatmaps from a 60-minute club match depends mostly on tripod placement. Use this quick court setup before your next session.</p>
 
     <div class="card">
       <h2>1. Best Camera Angle (Fixed Baseline Tripod)</h2>
       <ul>
-        <li><strong>Distance &amp; height</strong>: Place your tripod 1.5–2.5m behind the baseline at roughly 1.8–2.2m height so both baselines and sidelines fit cleanly in frame.</li>
+        <li><strong>Distance &amp; height</strong>: Place your tripod 1.5–2.5m behind the baseline at roughly 1.8–2.2m height so all four court corners fit cleanly in frame — this also gives v1.1.0's automatic court calibration, singles 9-zone coverage, and doubles heatmaps the sharpest accuracy.</li>
         <li><strong>Landscape 1x lens</strong>: Film horizontally at 1080p 30fps or 60fps using the main 1x lens (use 0.5x only when back-wall space is very tight).</li>
         <li><strong>Lock exposure &amp; focus</strong>: Tap and hold on the net center to lock AE/AF so indoor LED lighting doesn't flicker between rallies.</li>
       </ul>
@@ -156,10 +157,10 @@
     </div>
 
     <div class="card">
-      <h2>3. Quick Offline Workflow in Rallysis (iPhone)</h2>
+      <h2>3. Quick Offline Workflow in Rallysis v1.1.0 (iPhone)</h2>
       <ul>
-        <li>Record live or import your match from Photos — Rallysis detects every rally on-device with zero cloud upload.</li>
-        <li>Use the single-page 0.1s dual handles to tighten boundaries or split any merged rally.</li>
+        <li>Record live or import your match from Photos — Rallysis detects every rally on-device with zero cloud upload, and supports background pause &amp; resume on long files.</li>
+        <li>Use the single-page 0.1s dual handles to tighten boundaries or split any merged rally, then inspect v1.1.0 singles 9-zone coverage, doubles heatmaps, and auto session splits.</li>
         <li>Star your best doubles rallies and export one merged clip straight to WhatsApp, LINE, or WeChat.</li>
       </ul>
     </div>
@@ -170,6 +171,7 @@
   <footer>
     <a href="index.html">Home / 首页</a> ·
     <a href="badminton-rally-clipper.html">English Overview</a> ·
+    <a href="press.html">Press &amp; Media Kit</a> ·
     <a href="support.html">Support</a> ·
     <a href="privacy.html">Privacy Policy</a><br>
     Rallysis / 羽律 ·
