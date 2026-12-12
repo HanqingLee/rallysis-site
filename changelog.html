@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6827561191">
+  <link rel="canonical" href="https://rallysis.asia/changelog.html">
+  <title>羽律 Rallysis 更新日志 | Release Changelog (v1.0.0 – v1.1.1)</title>
+  <meta name="description" content="羽律 Rallysis（Badminton Rally Cut）iOS App Store 公开版本更新记录：v1.0.0、v1.0.1、v1.1.0、v1.1.1（2026-12-12 上架，新增 10 语种赛后热图复盘与断点续算）。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="羽律 Rallysis 更新日志 | Release Changelog">
+  <meta property="og:description" content="Public release history for Rallysis: Badminton Rally Cut on iPhone (v1.0.0 to v1.1.1).">
+  <meta property="og:url" content="https://rallysis.asia/changelog.html">
+  <meta property="og:image" content="https://rallysis.asia/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://rallysis.asia/og-cover.jpg">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --green: #1f7a4d;
+      --green-dark: #165b39;
+      --lime: #c8f169;
+      --ink: #10241a;
+      --muted: #4a5a51;
+      --bg: #f6f7f2;
+      --card: #ffffff;
+      --border: #dfe6d8;
+      --pill-bg: #e8f5ee;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e9f0e8;
+        --muted: #a9b8ad;
+        --bg: #0d1511;
+        --card: #121c16;
+        --border: #22342a;
+        --pill-bg: #1b3828;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Text", sans-serif; line-height: 1.65; color: var(--ink); background: var(--bg); }
+    main { max-width: 860px; margin: 0 auto; padding: 36px 20px 84px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 24px; flex-wrap: wrap; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .brand img { width: 52px; height: 52px; border-radius: 13px; border: 1px solid var(--border); }
+    .brand strong { font-size: 1.35rem; display: block; line-height: 1.15; }
+    .brand small { color: var(--green); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+    .controls { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .nav-links a { color: var(--green); text-decoration: none; font-weight: 600; margin-right: 10px; font-size: 0.92rem; }
+    .lang-switch button { cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 6px 14px; border-radius: 999px; font-size: 0.86rem; font-weight: 500; }
+    .lang-switch button.active { background: var(--green); color: #fff; border-color: var(--green); }
+    @media (prefers-color-scheme: dark) { .nav-links a { color: var(--lime); } }
+    .pill { display: inline-block; font-size: 0.8rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--pill-bg); color: var(--green); margin-left: 8px; }
+    @media (prefers-color-scheme: dark) { .pill { color: var(--lime); } }
+    h1 { font-size: 1.85rem; line-height: 1.25; margin: 8px 0 12px; }
+    .lead { font-size: 1.04rem; color: var(--muted); margin: 0 0 22px; }
+    .card { border: 1px solid var(--border); border-radius: 16px; padding: 20px 22px; margin: 18px 0; background: var(--card); }
+    .card h2 { margin: 0 0 10px; font-size: 1.16rem; display: flex; align-items: center; flex-wrap: wrap; }
+    ul { padding-left: 1.2em; margin: 8px 0 0; }
+    li { margin: 0.45em 0; }
+    .cta-btn { display: inline-flex; align-items: center; background: var(--green); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 12px; }
+    .cta-btn:hover { background: var(--green-dark); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+    footer a { color: var(--green); }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <a class="brand" href="index.html">
+      <img src="app-icon.png" alt="Rallysis icon" width="52" height="52">
+      <div><strong>羽律 Rallysis</strong><small>Release Changelog</small></div>
+    </a>
+    <div class="controls">
+      <nav class="nav-links">
+        <a href="index.html">首页 Home</a>
+        <a href="doubles-heatmap-guide.html">Heatmap Guide</a>
+        <a href="press.html">Press Kit</a>
+      </nav>
+      <div class="lang-switch">
+        <button id="btn-zh" class="active" type="button" onclick="setLang('zh')">中文</button>
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+  </div>
+
+  <section data-lang="zh">
+    <h1>羽律 Rallysis 版本更新日志</h1>
+    <p class="lead">记录自 App Store 首发以来的真实功能迭代。核心回合识别、剪辑与 720p 不限时长导出始终保持免费，¥18 / $2.99 一次性买断价格维持不变。</p>
+
+    <div class="card">
+      <h2>v1.1.1（当前在售）<span class="pill">2026-12-12 上架</span></h2>
+      <ul>
+        <li><strong>全面 10 语种赛后复盘本地化</strong>：将单打九宫格、双打站位热图、站位队形与场区空当界面完整适配 10 种商店语言，并同步更新 60 张 App Store 实机截图与中英文预览视频。</li>
+        <li><strong>赛后复盘工作流</strong>：支持自动球场标定与出画四角微调、单打九宫格与双打站位热图、多场次自动拆分与跨场对比。</li>
+        <li><strong>稳定性与隐私增强</strong>：长录像后台切出暂停与断点续算；后台线程异步删除记录消除主线程卡顿；修复部分零时长存量视频回合跳转偏移及滑块边界问题；检测算法改进反馈默认关闭。</li>
+        <li><strong>素材归档</strong>：<a href="https://github.com/HanqingLee/rallysis-site/releases/tag/v1.1.1" target="_blank" rel="noopener">GitHub Release v1.1.1</a> · <a href="doubles-heatmap-guide.html">双打热图复盘实战指南</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>v1.1.0<span class="pill">2026-12-11 上架</span></h2>
+      <ul>
+        <li>首次引入端侧赛后复盘工作流（自动球场标定、单打九宫格与双打 A/B 站位热图、多场次拆分）。</li>
+        <li>支持长录像后台暂停与断点续算、异步删除以及默认关闭可选算法反馈开关。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>v1.0.1 &amp; v1.0.0<span class="pill">2026-11 首发</span></h2>
+      <ul>
+        <li><strong>v1.0.1（2026-11-19）</strong>：优化长视频处理进度提示、导出稳定性与本地化元数据。</li>
+        <li><strong>v1.0.0（2026-11-16）</strong>：App Store 首发，提供 iPhone 本地离线自动回合识别、边录边分析、单页 0.1 秒双把手微调与切分、跨视频收藏合并导出。</li>
+      </ul>
+    </div>
+
+    <p><a class="cta-btn" href="https://apps.apple.com/app/id6827561191" target="_blank" rel="noopener">在 App Store 查看最新版本 (iPhone)</a></p>
+  </section>
+
+  <section data-lang="en">
+    <h1>Rallysis Release Changelog</h1>
+    <p class="lead">Verified App Store release history for Rallysis: Badminton Rally Cut on iPhone. Core rally detection, 0.1s trimming, and unlimited-length 720p export remain free with an optional $2.99 one-time unlock.</p>
+
+    <div class="card">
+      <h2>v1.1.1 (Current Live Version)<span class="pill">2026-12-12</span></h2>
+      <ul>
+        <li><strong>10-Language Post-Match Review Localization</strong>: Localized all singles 9-zone, doubles heatmap, formation share, and court-gap screens across 10 languages, paired with 60 refreshed App Store screenshots and bilingual App Previews.</li>
+        <li><strong>On-Device Post-Match Review</strong>: Automatic court calibration with corner fine-tuning, singles 9-zone &amp; doubles positioning heatmaps, and multi-match session splitting.</li>
+        <li><strong>Reliability &amp; Privacy</strong>: Background pause &amp; resume for long matches, off-main-thread record deletion, legacy zero-duration playback offset &amp; trim-bar fixes, and opt-in detection feedback off by default.</li>
+        <li><strong>Links</strong>: <a href="https://github.com/HanqingLee/rallysis-site/releases/tag/v1.1.1" target="_blank" rel="noopener">GitHub Release v1.1.1</a> · <a href="doubles-heatmap-guide.html?lang=en">Doubles Heatmap Guide</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>v1.1.0<span class="pill">2026-12-11</span></h2>
+      <ul>
+        <li>Introduced on-device post-match review, automatic court calibration, singles/doubles heatmaps, background pause &amp; resume, async deletion, and privacy-first opt-in defaults.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>v1.0.1 &amp; v1.0.0<span class="pill">Nov 2026</span></h2>
+      <ul>
+        <li><strong>v1.0.1 (2026-11-19)</strong>: Processing progress refinements, export stability improvements, and localized metadata updates.</li>
+        <li><strong>v1.0.0 (2026-11-16)</strong>: Initial iOS App Store launch with 100% offline rally detection, live record-and-analyze, 0.1s dual-handle studio trim &amp; split, and cross-video merged highlight export.</li>
+      </ul>
+    </div>
+
+    <p><a class="cta-btn" href="https://apps.apple.com/app/id6827561191" target="_blank" rel="noopener">View v1.1.1 on the App Store (iPhone)</a></p>
+  </section>
+
+  <footer>
+    <a href="index.html">Home / 首页</a> ·
+    <a href="guide.html">Filming Guide</a> ·
+    <a href="doubles-heatmap-guide.html">Heatmap Guide</a> ·
+    <a href="press.html">Press Kit</a> ·
+    <a href="support.html">Support</a> ·
+    <a href="privacy.html">Privacy Policy</a><br>
+    Rallysis / 羽律 ·
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">粤ICP备2025395868号-2</a>
+  </footer>
+</main>
+<script>
+function setLang(lang) {
+  var isEn = lang === 'en';
+  document.body.classList.toggle('en', isEn);
+  document.documentElement.lang = isEn ? 'en' : 'zh-Hans';
+  document.getElementById('btn-zh').classList.toggle('active', !isEn);
+  document.getElementById('btn-en').classList.toggle('active', isEn);
+}
+(function initLang() {
+  var params = new URLSearchParams(window.location.search);
+  var q = params.get('lang');
+  if (q === 'en' || q === 'zh') setLang(q);
+  else if (!(navigator.language || '').toLowerCase().startsWith('zh')) setLang('en');
+})();
+</script>
+</body>
+</html>

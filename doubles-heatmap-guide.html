@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6827561191">
+  <link rel="canonical" href="https://rallysis.asia/doubles-heatmap-guide.html">
+  <title>羽毛球双打站位热图与单打九宫格复盘实战指南 | Doubles Heatmap Guide — Rallysis v1.1.1</title>
+  <meta name="description" content="拍完双打或单打整场录像后，如何在 iPhone 上离线完成自动球场标定、看懂双打前后/并排站位占比、队友间距、3×3 场区空当率与单打九宫格热图（羽律 Rallysis v1.1.1）。">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="羽毛球双打站位热图与单打九宫格复盘指南 — 羽律 Rallysis v1.1.1">
+  <meta property="og:description" content="On-device badminton doubles positioning heatmaps, partner spacing, 3x3 open-zone matrix, and singles 9-zone review on iPhone.">
+  <meta property="og:url" content="https://rallysis.asia/doubles-heatmap-guide.html">
+  <meta property="og:image" content="https://rallysis.asia/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://rallysis.asia/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "羽毛球双打站位热图与单打九宫格复盘实战指南 | Doubles Heatmap Guide",
+    "description": "Practical filming and post-match review guide for Rallysis v1.1.1 on iPhone: automatic court calibration, doubles A/B positioning heatmaps, formation share, and 3x3 court gaps.",
+    "url": "https://rallysis.asia/doubles-heatmap-guide.html",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rallysis"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --green: #1f7a4d;
+      --green-dark: #165b39;
+      --lime: #c8f169;
+      --ink: #10241a;
+      --muted: #4a5a51;
+      --bg: #f6f7f2;
+      --card: #ffffff;
+      --border: #dfe6d8;
+      --pill-bg: #e8f5ee;
+      --warn-bg: #fff8ea;
+      --warn-border: #ead7ad;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e9f0e8;
+        --muted: #a9b8ad;
+        --bg: #0d1511;
+        --card: #121c16;
+        --border: #22342a;
+        --pill-bg: #1b3828;
+        --warn-bg: #1d1910;
+        --warn-border: #4a3d20;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Text", sans-serif; line-height: 1.65; color: var(--ink); background: var(--bg); }
+    main { max-width: 880px; margin: 0 auto; padding: 36px 20px 84px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 24px; flex-wrap: wrap; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .brand img { width: 52px; height: 52px; border-radius: 13px; border: 1px solid var(--border); }
+    .brand strong { font-size: 1.35rem; display: block; line-height: 1.15; }
+    .brand small { color: var(--green); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+    .controls { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .nav-links a { color: var(--green); text-decoration: none; font-weight: 600; margin-right: 10px; font-size: 0.92rem; }
+    .lang-switch button { cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 6px 14px; border-radius: 999px; font-size: 0.86rem; font-weight: 500; }
+    .lang-switch button.active { background: var(--green); color: #fff; border-color: var(--green); }
+    @media (prefers-color-scheme: dark) { .nav-links a { color: var(--lime); } }
+    .pill { display: inline-block; font-size: 0.8rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--pill-bg); color: var(--green); margin-right: 6px; margin-bottom: 8px; }
+    @media (prefers-color-scheme: dark) { .pill { color: var(--lime); } }
+    h1 { font-size: 1.85rem; line-height: 1.25; margin: 8px 0 12px; }
+    .lead { font-size: 1.05rem; color: var(--muted); margin: 0 0 22px; }
+    .card { border: 1px solid var(--border); border-radius: 16px; padding: 20px 22px; margin: 18px 0; background: var(--card); }
+    .card h2 { margin: 0 0 10px; font-size: 1.16rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 12px; }
+    @media (max-width: 720px) { .grid-2 { grid-template-columns: 1fr; } }
+    .shot-box { border: 1px solid var(--border); border-radius: 14px; padding: 12px; background: #fafcf9; }
+    .shot-box img { width: 100%; height: auto; border-radius: 10px; border: 1px solid #dfe8e2; display: block; }
+    .shot-box p { margin: 8px 0 0; font-size: 0.88rem; color: #36453c; }
+    .notice { background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: 14px; padding: 16px 20px; margin: 18px 0; font-size: 0.94rem; }
+    .cta-btn { display: inline-flex; align-items: center; background: var(--green); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 12px; }
+    .cta-btn:hover { background: var(--green-dark); }
+    ul { padding-left: 1.2em; margin: 8px 0 0; }
+    li { margin: 0.5em 0; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+    footer a { color: var(--green); }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <a class="brand" href="index.html">
+      <img src="app-icon.png" alt="Rallysis icon" width="52" height="52">
+      <div><strong>羽律 Rallysis</strong><small>Post-Match Heatmap Guide · v1.1.1</small></div>
+    </a>
+    <div class="controls">
+      <nav class="nav-links">
+        <a href="index.html">首页 Home</a>
+        <a href="guide.html">Filming Guide</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="press.html">Press Kit</a>
+      </nav>
+      <div class="lang-switch">
+        <button id="btn-zh" class="active" type="button" onclick="setLang('zh')">中文</button>
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+  </div>
+
+  <section data-lang="zh">
+    <div>
+      <span class="pill">v1.1.1 已上线</span>
+      <span class="pill">端侧离线复盘</span>
+      <span class="pill">双打 &amp; 单打适用</span>
+    </div>
+    <h1>羽毛球双打站位热图与单打九宫格复盘实战指南</h1>
+    <p class="lead">
+      很多球友打完球录了整场视频，剪出高光回合发群之后，最常问搭档的一句话是：「刚才这局我们是不是经常挤在中场、左网前老漏球？」在 <strong>羽律 Rallysis v1.1.1</strong> 里，只要一部架在底线的 iPhone，不传云端也能在本地算出单双打站位热图、轮转占比和场区空当。
+    </p>
+
+    <div class="card">
+      <h2>1. 拍前准备：让自动球场标定一次对齐</h2>
+      <ul>
+        <li><strong>画面拍全四条边线角</strong>：将三脚架放在底线后方 1.5–2.5 米、高度约 1.8–2.2 米处，用 1x 横屏拍到完整半场/全场边线，App 即可自动标定球场透视网格。</li>
+        <li><strong>双打穿深浅区分的球衣</strong>：双打热图支持按「A 球员 / B 球员」双色分图层展示并切换单人视角；两位搭档穿着色差明显时，分人统计更稳。</li>
+        <li><strong>自动标定轻微偏移怎么办</strong>：在光线复杂或球馆白线反光时，进入标定页手动拖动四角微调即可对齐，不需要重算整段视频。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. 看懂双打复盘里的 4 个关键指标（实机截图对照）</h2>
+      <div class="grid-2">
+        <div class="shot-box">
+          <img src="media/v110-doubles-heatmap.jpg" alt="Rallysis v1.1.1 双打站位热图实机截图" loading="lazy">
+          <p><strong>双人站位热图 + 队友间距</strong>：绿色与黄色散点分别对应两位搭档在场内的停留密度，可一键切换「双人 / 只看 A / 只看 B」，并汇总「队友间距（米）」与打球总时长。</p>
+        </div>
+        <div class="shot-box">
+          <img src="media/v110-tactical-insights.jpg" alt="Rallysis v1.1.1 站位队形与场区空当分析" loading="lazy">
+          <p><strong>站位队形 + 3×3 场区空当</strong>：量化「前后站位 / 并排站位 / 斜线站位」比例与前后轮转总次数；九宫格标注各区域无人覆盖占比（如「左网前 97.6% 空当」），并可直接点进「最长多拍 / 跑动最多 / 轮转最频」对应回合回看录像。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>3. 单打九宫格与多场次自动拆分</h2>
+      <div class="grid-2">
+        <div class="shot-box">
+          <img src="media/v110-singles-heatmap.jpg" alt="Rallysis v1.1.1 单打九宫格与移动热图" loading="lazy">
+          <p><strong>单打九宫格覆盖率</strong>：直观统计前/中/后场左中右 9 格落脚覆盖面积与中心回位距离，快速定位习惯性回中慢或网前漏防的半区。</p>
+        </div>
+        <div class="shot-box">
+          <img src="media/v110-studio-review.jpg" alt="Rallysis v1.1.1 剪辑工作台生成复盘入口" loading="lazy">
+          <p><strong>连录多局也能自动拆场</strong>：一整晚只按了一次录制的 60 分钟视频，可在复盘模块按局自动拆分成多场并做跨场对比；导出剪辑则支持 0.1 秒双把手微调。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="notice">
+      <strong>诚实边界说明：</strong>
+      羽律的站位热图与跑动估算是基于单目底线视频的端侧视觉分析，用来发现「前后轮转偏少」「左网前长期漏空」等宏观趋势非常实用，但不能替代专业鹰眼测速或高速多机位骨骼追踪；若场内多人穿行遮挡或严重侧拍，建议先用 0.1 秒剪辑核对回合起止点后再看复盘趋势。
+    </div>
+
+    <p><a class="cta-btn" href="https://apps.apple.com/app/id6827561191" target="_blank" rel="noopener">前往 App Store 免费试用（仅限 iPhone · 720p 导出免费）</a></p>
+  </section>
+
+  <section data-lang="en">
+    <div>
+      <span class="pill">v1.1.1 Live</span>
+      <span class="pill">100% On-Device Review</span>
+      <span class="pill">Doubles &amp; Singles</span>
+    </div>
+    <h1>How to Film &amp; Read Badminton Doubles Heatmaps Offline on iPhone</h1>
+    <p class="lead">
+      After splitting a 60-minute club night video into playable rallies, the next question partners ask is always tactical: <em>"Were we stuck side-by-side too long, or leaving the front-left corner wide open?"</em> <strong>Rallysis v1.1.1</strong> computes singles 9-zone coverage and doubles positioning heatmaps completely offline on your iPhone.
+    </p>
+
+    <div class="card">
+      <h2>1. Filming Checklist for Accurate Court Calibration</h2>
+      <ul>
+        <li><strong>Keep all 4 court corners visible</strong>: Place your tripod 1.5–2.5m behind the baseline at ~1.8–2.2m height using the 1x landscape lens so automatic court calibration locks onto the lines cleanly.</li>
+        <li><strong>Wear contrasting shirts in doubles</strong>: Doubles mode separates Player A and Player B into distinct color trails (plus an instant toggle for Both / A only / B only). Distinct light vs. dark jerseys improve player separation.</li>
+        <li><strong>Quick manual corner nudge</strong>: If strong gym glare shifts a boundary line, drag the four calibration corners manually in seconds before reviewing stats.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. Reading the Four Core Doubles Metrics (Unretouched In-App Captures)</h2>
+      <div class="grid-2">
+        <div class="shot-box">
+          <img src="media/v110-doubles-heatmap.jpg" alt="Rallysis v1.1.1 Doubles Positioning Heatmap" loading="lazy">
+          <p><strong>Dual-Layer Heatmap &amp; Partner Spacing</strong>: Green and amber scatter points visualize where each partner spends rallies, alongside average partner spacing (meters) and active shuttle time.</p>
+        </div>
+        <div class="shot-box">
+          <img src="media/v110-tactical-insights.jpg" alt="Rallysis v1.1.1 Formation Share and 3x3 Court Gaps" loading="lazy">
+          <p><strong>Formation Share &amp; 3×3 Open-Zone Matrix</strong>: Breaks down front-back vs. side-by-side vs. diagonal positioning, total rotations, and uncovered court zones — plus one-tap jump links to your longest, highest-movement, or most-rotated rallies.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>3. Singles 9-Zone Coverage &amp; Multi-Match Session Splitting</h2>
+      <div class="grid-2">
+        <div class="shot-box">
+          <img src="media/v110-singles-heatmap.jpg" alt="Rallysis v1.1.1 Singles 9-Zone Heatmap" loading="lazy">
+          <p><strong>Singles 9-Zone Coverage</strong>: Shows exact dwell percentage across front/mid/back left-center-right zones and average recovery distance from center base.</p>
+        </div>
+        <div class="shot-box">
+          <img src="media/v110-studio-review.jpg" alt="Rallysis v1.1.1 Studio 0.1s Trim and Review Entry" loading="lazy">
+          <p><strong>Multi-Match Auto-Split</strong>: Leave the camera rolling across back-to-back club games; Rallysis splits sessions automatically and links every insight straight back to the 0.1s video studio.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="notice">
+      <strong>Honest Limits:</strong>
+      Single-camera monocular heatmaps are designed for practical club-level habit spotting (formation balance, weak corner exposure, recovery center), not millimeter Hawk-Eye line calling. Heavy occlusion from adjacent courts or extreme side angles can introduce noise; use the 0.1s trim handles to verify rally intervals anytime.
+    </div>
+
+    <p><a class="cta-btn" href="https://apps.apple.com/app/id6827561191" target="_blank" rel="noopener">Download Rallysis Free on App Store (iPhone Only)</a></p>
+  </section>
+
+  <footer>
+    <a href="index.html">Home / 首页</a> ·
+    <a href="guide.html">Filming Guide / 机位指南</a> ·
+    <a href="changelog.html">Changelog / 更新日志</a> ·
+    <a href="press.html">Press Kit</a> ·
+    <a href="support.html">Support</a> ·
+    <a href="privacy.html">Privacy Policy</a><br>
+    Rallysis / 羽律 ·
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">粤ICP备2025395868号-2</a>
+  </footer>
+</main>
+<script>
+function setLang(lang) {
+  var isEn = lang === 'en';
+  document.body.classList.toggle('en', isEn);
+  document.documentElement.lang = isEn ? 'en' : 'zh-Hans';
+  document.getElementById('btn-zh').classList.toggle('active', !isEn);
+  document.getElementById('btn-en').classList.toggle('active', isEn);
+}
+(function initLang() {
+  var params = new URLSearchParams(window.location.search);
+  var q = params.get('lang');
+  if (q === 'en' || q === 'zh') setLang(q);
+  else if (!(navigator.language || '').toLowerCase().startsWith('zh')) setLang('en');
+})();
+</script>
+</body>
+</html>
