@@ -1,0 +1,31 @@
+# Rallysis: Badminton Rally Cut (羽律)
+
+> iPhone-only (iOS 17+) offline badminton match video rally clipper and post-match court heatmap review app. Current public version: v1.1.1 (released December 12, 2026). Apple ID: 6827561191.
+
+Rallysis helps club badminton players and coaches turn 50–70 minute baseline tripod match recordings into shareable rally clips and on-device singles/doubles positioning heatmaps without cloud uploads, accounts, or monthly subscriptions.
+
+## Key Capabilities (v1.1.1)
+
+- **100% On-Device Rally Splitting**: Record live or import long recordings from iPhone Photos; skips dead time (shuttle pickups and breaks) locally with background pause and resume.
+- **0.1s Dual-Handle Trim & Merge**: Fine-tune rally start/end points by 0.1s, split manually, star favorites across multiple matches, and merge highlights into one export.
+- **Post-Match Court Review**: Automatic court calibration (with manual 4-corner adjustment), multi-match session auto-splitting, singles 9-zone court coverage & center recovery distance, doubles A/B dual-color player heatmaps, partner spacing, formation share (front-back / side-by-side / diagonal), rotation count, and 3x3 open-zone matrix.
+- **Privacy & Languages**: No account required, no video uploads, optional improvement feedback off by default; localized in 10 languages (zh-Hans, zh-Hant, en-US, ja, ko, da, id, ms, th, vi).
+
+## Transparent Pricing & Honest Platform Limits
+
+- **Free Core**: Automatic rally detection, 0.1s editing, post-match heatmaps, and unlimited-length 720p export (with a small corner watermark) are free.
+- **Optional One-Time Unlock**: $2.99 USD / ¥18 CNY Lifetime Unlock removes the export watermark and unlocks 1080p / source-quality export. No monthly or annual subscriptions.
+- **Platform & Filming Limits**: iPhone only (iOS 17+, no Android version). Works best from a fixed ~2m tripod behind the baseline showing all 4 court corners in 1x landscape; side angles, heavy glare, or handheld shake can shift boundaries (recoverable via 0.1s handles).
+
+## Canonical Pages
+
+- [Official Website (CN / EN)](https://rallysis.asia/): Main landing page, 30s demo videos, and heatmap gallery.
+- [App Store Download](https://apps.apple.com/app/id6827561191): Official iOS App Store listing.
+- [English Clipper Overview](https://rallysis.asia/badminton-rally-clipper.html): Dedicated English feature overview for iPhone badminton rally clipping.
+- [Doubles Heatmap Guide](https://rallysis.asia/doubles-heatmap-guide.html): How to film and interpret doubles A/B positioning heatmaps and 3x3 court gaps.
+- [Singles 9-Zone & Video Editor Guide](https://rallysis.asia/singles-9zone-guide.html): How offline rally editing and singles 9-zone coverage work.
+- [Filming Setup Guide](https://rallysis.asia/guide.html): Recommended tripod height, angle, and AE/AF lock tips.
+- [Changelog](https://rallysis.asia/changelog.html): Release notes from v1.0.0 to v1.1.1.
+- [Press & Media Kit](https://rallysis.asia/press.html): Press assets and GitHub Release downloads.
+- [Privacy Policy](https://rallysis.asia/privacy.html): Offline privacy commitments.
+- [Support](https://rallysis.asia/support.html): Troubleshooting and feedback channels.

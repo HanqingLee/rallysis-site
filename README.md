@@ -7,6 +7,8 @@
 - **English Landing Page**: https://rallysis.asia/badminton-rally-clipper.html
 - **Filming & Auto-Clipping Guide (CN / EN)**: https://rallysis.asia/guide.html
 - **Doubles Heatmap & Post-Match Review Guide (CN / EN)**: https://rallysis.asia/doubles-heatmap-guide.html
+- **Singles 9-Zone & Offline Video Editor Guide (CN / EN)**: https://rallysis.asia/singles-9zone-guide.html
+- **AI Search Summary (`llms.txt`)**: https://rallysis.asia/llms.txt
 - **Public Release Changelog (CN / EN)**: https://rallysis.asia/changelog.html
 - **Press & Creator Media Kit (Videos & Covers)**: https://rallysis.asia/press.html · [GitHub Release v1.1.1](https://github.com/HanqingLee/rallysis-site/releases/tag/v1.1.1) · [v1.1.0 Promo Videos](https://github.com/HanqingLee/rallysis-site/releases/tag/v1.1.0)
 - **Support**: https://rallysis.asia/support.html
