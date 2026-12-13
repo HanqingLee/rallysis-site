@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6827561191">
+  <link rel="canonical" href="https://rallysis.asia/singles-9zone-guide.html">
+  <title>羽毛球录像自动剪辑与单打九宫格复盘指南 | Badminton Video Editor &amp; Singles 9-Zone Guide — Rallysis v1.1.1</title>
+  <meta name="description" content="专为羽毛球录像打造的 iPhone 本地离线剪辑工具（羽律 Rallysis v1.1.1）：自动去除捡球死球、0.1 秒双把手微调、跨场合并导出，并支持单打九宫格覆盖与中心回位距离统计。720p 不限时长免费，无订阅。">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="羽毛球录像自动剪辑与单打九宫格复盘指南 — 羽律 Rallysis v1.1.1">
+  <meta property="og:description" content="Offline iPhone badminton video editor: auto-cut dead time, 0.1s dual-handle trim, and singles 9-zone court coverage heatmaps. Free 720p export, no subscription.">
+  <meta property="og:url" content="https://rallysis.asia/singles-9zone-guide.html">
+  <meta property="og:image" content="https://rallysis.asia/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://rallysis.asia/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "如何在 iPhone 上离线剪辑 50 分钟羽毛球录像并跳过捡球空档？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "使用羽律 Rallysis v1.1.1（iOS 17+），从相册导入或现场录制整场录像，App 会在手机本地离线自动拆分回合、跳过捡球与擦汗空档，支持后台暂停与断点续算，并可在同页用 0.1 秒双把手微调合并导出。核心识别与 720p 导出不限时长免费。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does Rallysis v1.1.1 measure singles 9-zone court coverage?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "From a fixed baseline tripod video showing all four court corners, Rallysis runs automatic court calibration on-device and calculates dwell percentage across the 9 front/mid/back left-center-right zones plus average center recovery distance."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there an Android version or monthly subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Rallysis is currently iPhone-only (iOS 17+, no Android version). Core rally detection, 0.1s trimming, heatmaps, and unlimited-length 720p export are free; an optional $2.99 / ¥18 one-time Lifetime Unlock removes the corner watermark and unlocks 1080p/source export with no subscription."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --green: #1f7a4d;
+      --green-dark: #165b39;
+      --lime: #c8f169;
+      --ink: #10241a;
+      --muted: #4a5a51;
+      --bg: #f6f7f2;
+      --card: #ffffff;
+      --border: #dfe6d8;
+      --pill-bg: #e8f5ee;
+      --warn-bg: #fff8ea;
+      --warn-border: #ead7ad;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e9f0e8;
+        --muted: #a9b8ad;
+        --bg: #0d1511;
+        --card: #121c16;
+        --border: #22342a;
+        --pill-bg: #1b3828;
+        --warn-bg: #1d1910;
+        --warn-border: #4a3d20;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Text", sans-serif; line-height: 1.65; color: var(--ink); background: var(--bg); }
+    main { max-width: 880px; margin: 0 auto; padding: 36px 20px 84px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 24px; flex-wrap: wrap; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .brand img { width: 52px; height: 52px; border-radius: 13px; border: 1px solid var(--border); }
+    .brand strong { font-size: 1.35rem; display: block; line-height: 1.15; }
+    .brand small { color: var(--green); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+    .controls { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .nav-links a { color: var(--green); text-decoration: none; font-weight: 600; margin-right: 10px; font-size: 0.92rem; }
+    .lang-switch button { cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 6px 14px; border-radius: 999px; font-size: 0.86rem; font-weight: 500; }
+    .lang-switch button.active { background: var(--green); color: #fff; border-color: var(--green); }
+    @media (prefers-color-scheme: dark) { .nav-links a { color: var(--lime); } }
+    .pill { display: inline-block; font-size: 0.8rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--pill-bg); color: var(--green); margin-right: 6px; margin-bottom: 8px; }
+    @media (prefers-color-scheme: dark) { .pill { color: var(--lime); } }
+    h1 { font-size: 1.85rem; line-height: 1.25; margin: 8px 0 12px; }
+    .lead { font-size: 1.05rem; color: var(--muted); margin: 0 0 22px; }
+    .card { border: 1px solid var(--border); border-radius: 16px; padding: 20px 22px; margin: 18px 0; background: var(--card); }
+    .card h2 { margin: 0 0 10px; font-size: 1.16rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 12px; }
+    @media (max-width: 720px) { .grid-2 { grid-template-columns: 1fr; } }
+    .shot-box { border: 1px solid var(--border); border-radius: 14px; padding: 12px; background: #fafcf9; }
+    .shot-box img { width: 100%; height: auto; border-radius: 10px; border: 1px solid #dfe8e2; display: block; }
+    .shot-box p { margin: 8px 0 0; font-size: 0.88rem; color: #36453c; }
+    .notice { background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: 14px; padding: 16px 20px; margin: 18px 0; font-size: 0.94rem; }
+    .cta-btn { display: inline-flex; align-items: center; background: var(--green); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 12px; }
+    .cta-btn:hover { background: var(--green-dark); }
+    ul { padding-left: 1.2em; margin: 8px 0 0; }
+    li { margin: 0.5em 0; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+    footer a { color: var(--green); }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="zh"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <a class="brand" href="index.html">
+      <img src="app-icon.png" alt="Rallysis icon" width="52" height="52">
+      <div><strong>羽律 Rallysis</strong><small>Offline Video Editor &amp; 9-Zone Guide · v1.1.1</small></div>
+    </a>
+    <div class="controls">
+      <nav class="nav-links">
+        <a href="index.html">首页 Home</a>
+        <a href="doubles-heatmap-guide.html">Doubles Heatmap</a>
+        <a href="guide.html">Filming Guide</a>
+        <a href="changelog.html">Changelog</a>
+      </nav>
+      <div class="lang-switch">
+        <button id="btn-zh" class="active" type="button" onclick="setLang('zh')">中文</button>
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+  </div>
+
+  <section data-lang="zh">
+    <div>
+      <span class="pill">v1.1.1 现网可用</span>
+      <span class="pill">羽毛球录像自动剪辑</span>
+      <span class="pill">单打九宫格复盘</span>
+    </div>
+    <h1>羽毛球录像自动剪辑与单打九宫格复盘实战指南</h1>
+    <p class="lead">
+      很多球友用通用视频剪辑软件处理一小时球局原片时，光拖进度条跳过捡球和擦汗就要半小时。<strong>羽律 Rallysis（v1.1.1）</strong>专为羽毛球录像设计：在 iPhone 本地离线拆出每一拍回合，支持 0.1 秒双把手微调合并，并自动生成单打九宫格覆盖与回位距离统计。
+    </p>
+
+    <div class="card">
+      <h2>1. 为什么专门的羽毛球录像剪辑工具更省时间？</h2>
+      <ul>
+        <li><strong>自动剔除死球、只留打球多拍</strong>：导入 50–70 分钟整场 MP4 或边录边算，本地视觉模型自动标出每个完整回合。</li>
+        <li><strong>长录像后台暂停与断点续算</strong>：分析半小时长视频时切出去回微信，App 会自动保存进度并在返回后接续，不白跑算力。</li>
+        <li><strong>单页 0.1 秒双把手微调 + 跨场合并导出</strong>：万一某拍起点偏早半秒，同页拖动双把手微调，再星标收藏跨场精彩回合一键合并发微信群（建议用「发送文件」保持清晰）。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. 看懂单打九宫格与剪辑工作台（实机截图对照）</h2>
+      <div class="grid-2">
+        <div class="shot-box">
+          <img src="media/v110-studio-review.jpg" alt="羽律 Rallysis 单页 0.1 秒剪辑工作台" loading="lazy">
+          <p><strong>单页 0.1 秒剪辑台</strong>：顶部实景视频预览 + 下方回合列表与双把手微调，直接在同一页面发起「生成赛后复盘」。</p>
+        </div>
+        <div class="shot-box">
+          <img src="media/v110-singles-heatmap.jpg" alt="羽律 Rallysis 单打九宫格与中心回位热图" loading="lazy">
+          <p><strong>单打九宫格覆盖与回位距离</strong>：按前/中/后场左中右九个区域统计停留占比与落脚热点，配合平均中心回位距离，快速看清被动后退或网前回中慢的问题。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>3. 透明定价与平台说明</h2>
+      <ul>
+        <li><strong>平台支持</strong>：目前仅支持 <strong>iPhone（iOS 17 及以上）</strong>，暂无安卓版，无需注册或登录账号，不上传视频到云端。</li>
+        <li><strong>720p 导出不限时长免费</strong>：回合识别、0.1 秒剪辑、单打九宫格、双打热图与 720p 导出均不限视频时长免费（带小角标水印）。</li>
+        <li><strong>可选 ¥18 一次性买断</strong>：仅需去水印或导出 1080p / 原画质时才需 ¥18 买断，不做按月订阅。</li>
+      </ul>
+    </div>
+
+    <div class="notice">
+      <strong>诚实边界提醒：</strong>
+      建议使用底线正后方约 2 米三脚架 1x 横屏拍全四个场角；大幅晃动、强逆光或大斜角侧拍可能导致起止偏移或球场标定误差，可用同页 0.1 秒双把手与手动四角标定微调补齐。
+    </div>
+
+    <p><a class="cta-btn" href="https://apps.apple.com/app/id6827561191" target="_blank" rel="noopener">App Store 免费下载「羽律」（iPhone · 720p 导出免费）</a></p>
+  </section>
+
+  <section data-lang="en">
+    <div>
+      <span class="pill">v1.1.1 Live</span>
+      <span class="pill">Offline Badminton Video Editor</span>
+      <span class="pill">Singles 9-Zone Coverage</span>
+    </div>
+    <h1>iPhone Badminton Video Editor &amp; Singles 9-Zone Coverage Guide</h1>
+    <p class="lead">
+      General video editors force you to scrub past 40 minutes of shuttle pickups to find 12 minutes of rallies. <strong>Rallysis v1.1.1</strong> is built specifically for club badminton recordings on iPhone: offline auto-rally splitting, 0.1s dual-handle trimming, merged highlight reels, and singles 9-zone footwork heatmaps.
+    </p>
+
+    <div class="card">
+      <h2>1. Built for Long Tripod Recordings (Without Cloud Uploads)</h2>
+      <ul>
+        <li><strong>Automatic rally splitting</strong>: Import 50–70 minute recordings from Photos or record live; Rallysis detects playable rallies on-device with zero account or cloud upload.</li>
+        <li><strong>Background pause &amp; resume</strong>: Safely switch apps while analyzing long match footage and pick up right where you left off.</li>
+        <li><strong>One-page 0.1s trim &amp; merge</strong>: Nudge rally boundaries by 0.1s, star favorites across sessions, and export a single highlight reel for WhatsApp, LINE, or WeChat.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. Singles 9-Zone Heatmap &amp; Clip Studio (In-App Captures)</h2>
+      <div class="grid-2">
+        <div class="shot-box">
+          <img src="media/v110-studio-review.jpg" alt="Rallysis 0.1s Badminton Video Studio" loading="lazy">
+          <p><strong>One-Page 0.1s Studio</strong>: Inspect detected points, nudge boundaries to 0.1s, split or merge rallies, and jump straight into post-match review.</p>
+        </div>
+        <div class="shot-box">
+          <img src="media/v110-singles-heatmap.jpg" alt="Rallysis Singles 9-Zone Heatmap and Recovery Distance" loading="lazy">
+          <p><strong>Singles 9-Zone Coverage &amp; Recovery</strong>: Measures time spent across all 9 front/mid/back zones and average center recovery distance to spotlight slow resets or exposed corners.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>3. Transparent Pricing &amp; Compatibility</h2>
+      <ul>
+        <li><strong>iPhone only (iOS 17+)</strong>: No Android version yet. All processing stays local on your phone; optional improvement feedback is off by default.</li>
+        <li><strong>Free core &amp; 720p export</strong>: Auto rally detection, 0.1s editing, singles/doubles heatmaps, and unlimited-length 720p export (with a small watermark) are free.</li>
+        <li><strong>Optional $2.99 one-time unlock</strong>: Removes the export watermark and unlocks 1080p / source-quality export with zero subscriptions.</li>
+      </ul>
+    </div>
+
+    <div class="notice">
+      <strong>Honest Limits:</strong>
+      Works best from a fixed ~2m baseline tripod capturing all four court corners in 1x landscape. Extreme side angles, strong backlight, or heavy shake can shift cut points — use the 0.1s dual handles or manual 4-corner calibration adjustment anytime.
+    </div>
+
+    <p><a class="cta-btn" href="https://apps.apple.com/app/id6827561191" target="_blank" rel="noopener">Download Rallysis Free on App Store (iPhone)</a></p>
+  </section>
+
+  <footer>
+    <a href="index.html">Home / 首页</a> ·
+    <a href="doubles-heatmap-guide.html">Doubles Heatmap / 双打热图</a> ·
+    <a href="guide.html">Filming Guide / 机位指南</a> ·
+    <a href="changelog.html">Changelog / 更新日志</a> ·
+    <a href="press.html">Press Kit</a> ·
+    <a href="support.html">Support</a> ·
+    <a href="privacy.html">Privacy Policy</a><br>
+    Rallysis / 羽律 ·
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">粤ICP备2025395868号-2</a>
+  </footer>
+</main>
+<script>
+function setLang(lang) {
+  var isEn = lang === 'en';
+  document.body.classList.toggle('en', isEn);
+  document.documentElement.lang = isEn ? 'en' : 'zh-Hans';
+  document.getElementById('btn-zh').classList.toggle('active', !isEn);
+  document.getElementById('btn-en').classList.toggle('active', isEn);
+}
+(function initLang() {
+  var params = new URLSearchParams(window.location.search);
+  var q = params.get('lang');
+  if (q === 'en' || q === 'zh') setLang(q);
+  else if (!(navigator.language || '').toLowerCase().startsWith('zh')) setLang('en');
+})();
+</script>
+</body>
+</html>
